@@ -11,21 +11,37 @@ a {
   text-decoration: none;
   color: #14004b;
 }
-
-.hero-section img {
-  align-items: center;                                                                      display: block;
-  max-width: 80%;
-  height: auto;
-}
-
-.hero-section p {
-  max-width: 6px;
+.hero-section {
+  padding: 24px;
 }
 
 .hero-section h2 {
-  margin: 16px;
+  margin: 0 0 12px;
 }
 
+.hero-section p {
+  max-width: 60ch;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.hero-section img {
+  display: block;
+  width: min(80%, 1240px);
+  height: auto;
+  margin-top: 20px;
+}
+
+.hero-section button {
+  display: block;
+  margin: 0 0 20px;
+  background-color: #c3bcc7;
+  color: #14004b;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
 
 .home-header{
   display: flex;
@@ -42,18 +58,6 @@ a {
   display: flex;
   gap: 4px;
   list-style: none;
-}
-
-.hero-section button {
-  display: inline-block;
-  margin-top: 16px;
-  background-color: #c3bcc7;
-  gap: 20px;
-  color: #14004b;
-  border: none;
-  padding: 10px 20px;
-  cursor: pointer;
-  font-size: 16px;
 }
 
 .features{
