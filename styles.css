@@ -1,32 +1,50 @@
 .main {
   margin: 0;
 }
-
-.header {
-  display: flex;
-  gap: 24px;
-  background-color: #eed2ff;
-  padding: 16px;
-  border-bottom: 1px solid #14004b;
-  list-style: none;
+body {
   margin: 0;
-  text-decoration: none;
+  font-family: Arial, sans-serif;
+  color: #14004b;
 }
 
-.top-container {
+a {
+  text-decoration: none;
+  color: #14004b;
+}
+
+.hero-section img {
+  align-items: center;
+  display: block;
+  max-width: 80%;
+  height: auto;
+}
+
+.hero-section p {
+  max-width: 60ch;
+}
+
+.home-header{
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  padding: 10px 20px;
+  padding: 16px;
+  width: 100%;
   background-color: #eed2ff;
   border-bottom: 1px solid #14004b;
   text-decoration: none;
+  list-style: none;
+}
+
+.home-header ul {
+  display: flex;
+  gap: 4px;
   list-style: none;
 }
 
 .button {
+  display: inline-block;
+  margin-top: 16px;
   background-color: #c3bcc7;
-  gap
+  gap: 20px;
   color: #14004b;
   border: none;
   padding: 10px 20px;
