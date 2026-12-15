@@ -2,6 +2,15 @@
   margin: 0;
 }
 
+.header {
+  background-color: #eed2ff;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #14004b;
+  list-style-type: none;
+  text-decoration: none;
+}
+
 .top-container {
   display: flex;
   justify-content: space-between;
@@ -9,4 +18,5 @@
   padding: 10px 20px;
   background-color: #eed2ff;
   border-bottom: 1px solid #14004b;
+  text-decoration: none;
 }
