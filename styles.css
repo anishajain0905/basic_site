@@ -13,15 +13,19 @@ a {
 }
 
 .hero-section img {
-  align-items: center;
-  display: block;
+  align-items: center;                                                                      display: block;
   max-width: 80%;
   height: auto;
 }
 
 .hero-section p {
-  max-width: 60ch;
+  max-width: 6px;
 }
+
+.hero-section h2 {
+  margin: 16px;
+}
+
 
 .home-header{
   display: flex;
@@ -40,7 +44,7 @@ a {
   list-style: none;
 }
 
-.button {
+.hero-section button {
   display: inline-block;
   margin-top: 16px;
   background-color: #c3bcc7;
@@ -50,4 +54,8 @@ a {
   padding: 10px 20px;
   cursor: pointer;
   font-size: 16px;
+}
+
+.features{
+  display: flex;
 }
